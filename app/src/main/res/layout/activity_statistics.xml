@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- 頁面標題 -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="STATISTICS"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#29253F" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="抽卡統計分析"
+            android:textSize="15sp"
+            android:textColor="#51446F" />
+
+        <!-- 統計摘要 -->
+
+        <LinearLayout
+            android:id="@+id/summaryCard"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#E8DDF3">
+
+            <TextView
+                android:id="@+id/statTotalPulls"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="總抽卡次數：0"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="#29253F" />
+
+            <TextView
+                android:id="@+id/statUniqueCards"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="取得卡片種類：0"
+                android:textSize="16sp"
+                android:textColor="#51446F" />
+
+            <TextView
+                android:id="@+id/statGuaranteed"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="保底觸發次數：0"
+                android:textSize="16sp"
+                android:textColor="#51446F" />
+
+        </LinearLayout>
+
+        <!-- 稀有度統計 -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="稀有度統計"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#29253F" />
+
+        <LinearLayout
+            android:id="@+id/cardBirthday"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#F9E1CB">
+
+            <TextView
+                android:id="@+id/statBirthday"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#654321"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barBirthday"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:max="10000"
+                android:progressTint="#A66A32"
+                android:progressBackgroundTint="#E8DDF3" />
+
+            <TextView
+                android:id="@+id/rateBirthday"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#654321"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardThreeStar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#F5D9EC">
+
+            <TextView
+                android:id="@+id/statThreeStar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#85476F"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barThreeStar"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:max="10000"
+                android:progressTint="#B75B91"
+                android:progressBackgroundTint="#E8DDF3" />
+
+            <TextView
+                android:id="@+id/rateThreeStar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#85476F"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/cardTwoStar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:background="#D9D9E8">
+
+            <TextView
+                android:id="@+id/statTwoStar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#29253F"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <ProgressBar
+                android:id="@+id/barTwoStar"
+                style="@android:style/Widget.ProgressBar.Horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:max="10000"
+                android:progressTint="#79639C"
+                android:progressBackgroundTint="#B8B8CE" />
+
+            <TextView
+                android:id="@+id/rateTwoStar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="#51446F"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/statUnknown"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textColor="#51446F"
+            android:textSize="14sp"
+            android:visibility="gone" />
+
+    </LinearLayout>
+
+</ScrollView>

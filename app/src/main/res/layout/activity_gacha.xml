@@ -1,0 +1,168 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F4FC"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Header -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="GACHA"
+            android:textColor="#29253F"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtCurrentBannerName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="#51446F"
+            android:textSize="15sp" />
+
+        <!-- Banner Information -->
+
+        <ImageView
+            android:id="@+id/imgBanner"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:layout_marginTop="28dp"
+            android:background="#66547F"
+            android:padding="12dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="小豆沢こはね生日卡池" />
+
+        <!-- Crystal Information -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="#29253F"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="MY CRYSTALS"
+                android:textColor="#DCD4F3"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txtGachaCrystals"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="30,000"
+                android:textColor="#FFFFFF"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <!-- Gacha Info -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="vertical"
+            android:background="#E8DDF3"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="卡池機率"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#29253F"
+                android:layout_marginBottom="12dp" />
+
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="0">
+
+                <TableRow>
+
+                    <TextView
+                        android:text="★★"
+                        android:textSize="16sp"
+                        android:textColor="#29253F" />
+
+                    <TextView
+                        android:id="@+id/txtTwoStarRate"
+                        android:gravity="end"
+                        android:textSize="16sp"
+                        android:textColor="#29253F" />
+
+                </TableRow>
+
+                <TableRow>
+
+                    <TextView
+                        android:text="★★★"
+                        android:textSize="16sp"
+                        android:textColor="#29253F"
+                        android:paddingTop="8dp" />
+
+                    <TextView
+                        android:id="@+id/txtThreeStarRate"
+                        android:gravity="end"
+                        android:textSize="16sp"
+                        android:textColor="#29253F"
+                        android:paddingTop="8dp" />
+
+                </TableRow>
+
+                <TableRow>
+
+                    <TextView
+                        android:text="生日卡"
+                        android:textSize="16sp"
+                        android:textColor="#29253F"
+                        android:paddingTop="8dp" />
+
+                    <TextView
+                        android:id="@+id/txtBirthdayRate"
+                        android:gravity="end"
+                        android:textSize="16sp"
+                        android:textColor="#29253F"
+                        android:paddingTop="8dp" />
+
+                </TableRow>
+
+            </TableLayout>
+
+        </LinearLayout>
+
+        <!-- Gacha Buttons -->
+
+        <Button
+            android:id="@+id/btnSingle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="單抽　(300 水晶)" />
+
+        <Button
+            android:id="@+id/btnTen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="十連抽　(3,000 水晶)" />
+
+    </LinearLayout>
+
+</ScrollView>

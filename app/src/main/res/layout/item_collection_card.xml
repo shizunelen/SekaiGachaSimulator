@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="8dp">
+
+    <ImageView
+        android:id="@+id/collectionCardImage"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:scaleType="centerCrop"
+        android:contentDescription="Card image" />
+
+    <TextView
+        android:id="@+id/collectionCardName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#29253F"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingTop="6dp" />
+
+    <TextView
+        android:id="@+id/collectionCardRarity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="★★★★"
+        android:textColor="#51446F"
+        android:textSize="14sp"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/collectionCardQuantity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="持有：0"
+        android:textColor="#51446F"
+        android:textSize="12sp"
+        android:gravity="center" />
+
+</LinearLayout>
